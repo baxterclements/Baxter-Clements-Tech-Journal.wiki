@@ -1,7 +1,7 @@
 # Baxter Clements Tech Journal
 
-[SYS-480-01 Tech Journal](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-01-Tech-Journal)
+* [SYS-480-01 Tech Journal](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-01-Tech-Journal)
 
-[SEC-335-02 Tech Journal](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SEC-335-02)
+* [SEC-335-02 Tech Journal](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SEC-335-02)
 
-[NET-330-01 Tech Journal](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/NET-330-01)
+* [NET-330-01 Tech Journal](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/NET-330-01)
