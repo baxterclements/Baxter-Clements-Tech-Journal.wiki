@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki)
 
 # Tech Journals
 
