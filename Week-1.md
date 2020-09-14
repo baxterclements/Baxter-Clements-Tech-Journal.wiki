@@ -1,6 +1,6 @@
 ## vyos setup
 * Setup interfaces
-![Interfaces](https://imgur.com/VYDxiT8)
+![Interfaces](https://i.imgur.com/VYDxiT8.jpg)
 * Setup VRRP 
 * Setup NAT
 * Set Default Gateway
