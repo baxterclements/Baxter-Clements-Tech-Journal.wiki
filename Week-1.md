@@ -34,6 +34,6 @@
   * scan qr code with google authenticator phone app
   * answer questions
   * vi /etc/pam.d/sshd **add line "** auth required pam_google_authenticator.so **"**
-  * vi /etc/ssh/sshd_config **change** ChallengeResponseAuthentication from "no" to "yes"
+  * vi /etc/ssh/sshd_config **change** "ChallengeResponseAuthentication" from "no" to "yes"
   * system ctl restart sshd
   
