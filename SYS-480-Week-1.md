@@ -22,7 +22,7 @@
 * go to port groups and create port groups for both 480-wan and 480-lan
 ### Setup vyos
 * Go to virtual machines and create a VM called 480-fw3
-* Make it a 6.5 VM, use Linux Debian 9
+* Make it a 6.5 VM, use Linux Debian 10
 * Store it on the second datastore
 * 1gb memory and 8gb storage, make it thinly provisioned
 * Network adapter 1 connect to VM network 
@@ -42,4 +42,12 @@
   * set nat source rule 10 outbound interface eth0
   * set nat source rule 10 source address 10.0.17.0/24
   * set nat source rule 10 translation address masquerade
+* setup dns forwarding
+  * set service dns forwarding allow-from 10.0.17.0/24
+  * set service dns forwarding listen-address 10.0.17.2
+  * set service dns forwarding system
 ### Setup Xubuntu 
+* Create VM with 3gb memory and 16gb storage and make in thinly provisioned 
+* connect datastore file to xubuntu iso
+* After installation connect cd-rom to host device
+* set ip address to 10.0.17.100 netmask 24, gateway 10.0.17.2 and dns 10.0.17.2
