@@ -1,2 +1,2 @@
 * [Week 1](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-1)  
-* [SYS-480-01 Weekly Reflections](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-01-Weekly-Reflections)  
+* [Week 1 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-01-Weekly-Reflections)  
