@@ -48,6 +48,6 @@
   * set service dns forwarding system
 ### Setup Xubuntu 
 * Create VM with 3gb memory and 16gb storage and make in thinly provisioned 
-* connect datastore file to xubuntu iso
+* connect datastore file to Xubuntu iso
 * After installation connect cd-rom to host device
 * set ip address to 10.0.17.100 netmask 24, gateway 10.0.17.2 and dns 10.0.17.2
