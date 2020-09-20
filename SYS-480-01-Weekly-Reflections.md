@@ -1,1 +1,2 @@
-place holder
+After class on the 3rd, I followed the video and managed to set up IPMI and ESXI. The video was comprehensive enough and I was able to finish the setup easily. I also set  the ISO directory and the vswitch groups
+On the 9th, I set up vyos. It was straight forward for me as I had worked with vyos in class last year. After that, I set up the Xubuntu box. I had trouble connecting to the network but it turned out I needed to switch the network interface to the WAN.
