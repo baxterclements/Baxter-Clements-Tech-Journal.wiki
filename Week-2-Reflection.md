@@ -1,1 +1,1 @@
-pl
+I waited until the 20th to do this project. I managed to do all of the work on that day. I had a little trouble with keepalived and haproxy. I couldn't start the haproxy service on one of my servers. I found that the virtual IP doesn't get set on the backup until the master is shutdown. I shut down the master proxy server and turned on the backup and everything managed to work. Other than that I had no trouble. 
