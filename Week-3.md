@@ -1,3 +1,4 @@
+## [Video](https://drive.google.com/file/d/1s9IXeo33EjYNQOgad7_bIyK5jyhS6J6A/view?usp=sharing)
 ### vyos configs
 * Nat source rule to allow  otp out  
 ![](https://i.imgur.com/1q74kOz.jpg)
