@@ -10,4 +10,4 @@
 ![](https://i.imgur.com/Dow5NCW.jpg)  
 * add following to /etc/haproxy/haproxy.cfg  
 ![](https://i.imgur.com/p0U0KyF.jpg)  
-* make sure that one of you haproxy servers has their priority set to 100
+* make sure that one of your haproxy servers has their priority set to 100
