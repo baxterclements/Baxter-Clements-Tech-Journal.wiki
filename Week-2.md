@@ -7,6 +7,7 @@
 ### haproxy and virtual IP configs  
 * Download haproxy and keepalived on both ha boxes  
 * create  keepalived config /etc/keepalived/keepalived.conf  
-![](https://i.imgur.com/p0U0KyF.jpg)  
-* add following to /etc/haproxy/haproxy.cfg  
 ![](https://i.imgur.com/Dow5NCW.jpg)  
+* add following to /etc/haproxy/haproxy.cfg  
+![](https://i.imgur.com/p0U0KyF.jpg)  
+* make sure that one of you haproxy servers has their priority set to 100
