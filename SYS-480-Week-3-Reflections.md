@@ -1,1 +1,1 @@
-p
+I did the work for this project on the 23rd. I had a little trouble figuring out how to set up DHCP with Powershell. I had only done it with the GUI before. Once I found the commands it was straight forward. Syspreping the windows box wasn't hard and I had no trouble with the VCenter setup. 
