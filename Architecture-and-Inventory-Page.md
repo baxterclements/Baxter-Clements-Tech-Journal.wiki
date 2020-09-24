@@ -1,3 +1,4 @@
+![](https://i.imgur.com/KQwsyxF.jpg)  
 | **System**      | **Network** | **IP Address**      | **Notes** |
 |-------------|---------|-----------------|-------|
 | super-ipmi3 | Foster  | 192.168.3.28    |       |
