@@ -80,10 +80,10 @@
 * python manage.py createsuperuser
 * python manage.py runserver
 * vim ~/sec440/lib/python3.4/site-packages/django/http/request.py
-![](https://i.imgur.com/pzXQwuB.jpg)  
-* vim sec440/settings.py
-![](https://i.imgur.com/BAo1Z4v.jpg)  
-* python manage.py check
+![](https://i.imgur.com/pzXQwuB.jpg)    
+* vim sec440/settings.py  
+![](https://i.imgur.com/BAo1Z4v.jpg)   
+* python manage.py check  
 * python manage.py migrate
 * python manage.py createsuperuser
 **On u1 enter the following**
