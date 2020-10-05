@@ -1,4 +1,6 @@
-# Redundant Mariadb
+# Redundant Mariadb   
+**On all servers run**  
+* yum install mariadb-server
 **Select u1 to be master, on that server run the following commands**  
 * nano /etc/mysql/mariadb.conf.d/50-server.cnf  
 ![](https://i.imgur.com/JaVKtcj.jpg)  
