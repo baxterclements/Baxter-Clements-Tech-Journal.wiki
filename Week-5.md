@@ -50,8 +50,13 @@ Picture
 * STOP SLAVE;
 * CHANGE MASTER TO MASTER_HOST='10.0.5.10', MASTER_USER='slavename', MASTER_PASSWORD='password', MASTER_PORT=3306, MASTER_CONNECT_RETRY=10, MASTER_USE_GTID=current_pos;  
 
-**On all servers exit the mysql shell and input  
-* mysql_upgrade -u root -p 
+**On all servers exit the mysql shell and input**  
+* mysql_upgrade -u root -p  
 
-
-
+**On u2 and u3 enter**  
+* mysql -u root -p
+* RESET MASTER;
+* SET GLOBAL gtid_slave_pos='x-x-x';
+* START SLAVE UNTIL master_gtid_pos='x-x-x';
+**Replace the Xs with the number you got in the picture**  
+Picture
