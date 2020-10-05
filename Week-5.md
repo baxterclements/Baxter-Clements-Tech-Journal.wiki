@@ -90,8 +90,8 @@
 * CREATE USER 'baxter'@'10.0.5.100' IDENTIFIED BY 'password';
 * GRANT ALL PRIVILEGES ON SEC440.* TO 'baxter'@'10.0.5.100' IDENTIFIED BY 'password';
 * CREATE USER 'baxter'@'10.0.5.101' IDENTIFIED BY 'password';
-* GRANT ALL PRIVILEGES ON SEC440.* TO 'baxter'@'10.0.5.101' IDENTIFIED BY 'password';
+* GRANT ALL PRIVILEGES ON SEC440.* TO 'baxter'@'10.0.5.101' IDENTIFIED BY 'password';  
 **On web01**
-* python manage.py runserver 10.0.5.100:80
+* python manage.py runserver 10.0.5.100:80  
 **On web02**
-* python manage.py runserver 10.0.5.101:80
+* python manage.py runserver 10.0.5.101:80  
