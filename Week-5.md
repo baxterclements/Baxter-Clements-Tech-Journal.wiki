@@ -62,5 +62,36 @@
 **Replace the Xs with the number you got in the picture**  
 ![](https://i.imgur.com/65vRU0C.jpg)  
 
-
-  
+# Setup Django
+**All setup on web1 and web2**  
+* yum install python34 python34-devel python34-setuptools  
+* yum groupinstall 'Development Tools'  
+* wget http://dev.mysql.com/get/mysql57-community-release-el7-9.noarch.rpm
+* yum install mysql57-community-release-el7-9.noarch.rpm
+* yum install mysql-community-server mysql-community-devel
+* pip install virtualenv
+* virtualenv sec440
+* cd sec440/  
+* source bin/activate
+* pip install mysqlclient
+* pip install django
+* django-admin startproject mysite
+* python manage.py migrate
+* python manage.py createsuperuser
+* python manage.py runserver
+* vim ~/sec440/lib/python3.4/site-packages/django/http/request.py
+![](https://i.imgur.com/pzXQwuB.jpg)  
+* vim sec440/settings.py
+![](https://i.imgur.com/BAo1Z4v.jpg)  
+* python manage.py check
+* python manage.py migrate
+* python manage.py createsuperuser
+**On u1 enter the following**
+* CREATE USER 'baxter'@'10.0.5.100' IDENTIFIED BY 'password';
+* GRANT ALL PRIVILEGES ON SEC440.* TO 'baxter'@'10.0.5.100' IDENTIFIED BY 'password';
+* CREATE USER 'baxter'@'10.0.5.101' IDENTIFIED BY 'password';
+* GRANT ALL PRIVILEGES ON SEC440.* TO 'baxter'@'10.0.5.101' IDENTIFIED BY 'password';
+**On web01**
+* python manage.py runserver 10.0.5.100:80
+**On web02**
+* python manage.py runserver 10.0.5.101:80
