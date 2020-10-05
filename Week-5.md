@@ -1,7 +1,7 @@
 **Select u1 to be master, on that server run the following commands**  
 * nano /etc/mysql/mariadb.conf.d/50-server.cnf  
-Picture    
-Picture   
+![](https://i.imgur.com/JaVKtcj.jpg)
+![](https://i.imgur.com/8Qnfo15.jpg)
 
 **do the same thing on the other servers but change the server ID to 3 and 5 respectively.**  
  
@@ -42,7 +42,7 @@ Picture
 
 **Check the status of your Master with the following command**  
 * SELECT @@global.gtid_binlog_pos;  
-Picture
+![](https://i.imgur.com/65vRU0C.jpg)
 **Keep the number**  
 
 **On U2 and u3 enter a mysql shell**  
@@ -59,4 +59,4 @@ Picture
 * SET GLOBAL gtid_slave_pos='x-x-x';
 * START SLAVE UNTIL master_gtid_pos='x-x-x';
 **Replace the Xs with the number you got in the picture**  
-Picture
+![](https://i.imgur.com/65vRU0C.jpg)
