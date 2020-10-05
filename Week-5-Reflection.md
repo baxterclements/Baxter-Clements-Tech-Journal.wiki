@@ -1,1 +1,3 @@
-Week 5
+I had a very tough time with this. I first had trouble when I was trying to set up the redundant mysql servers. I couldn't get the servers to communicate with each other. I was using mysql instead of mariadb. I installed mariadb and was ablet o figure out how to set it up. 
+
+The next week I tried to set up Django. I managed to set up the service but I couldn't figure out how to add a new page. I ran out of time I still couldn't figure it out. However, I did manage to connect to the database servers, so I count it as a win. 
