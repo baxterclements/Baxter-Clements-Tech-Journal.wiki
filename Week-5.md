@@ -85,8 +85,8 @@
 ![](https://i.imgur.com/BAo1Z4v.jpg)   
 * python manage.py check  
 * python manage.py migrate
-* python manage.py createsuperuser
-**On u1 enter the following**
+* python manage.py createsuperuser  
+**On u1 enter the following**  
 * CREATE USER 'baxter'@'10.0.5.100' IDENTIFIED BY 'password';
 * GRANT ALL PRIVILEGES ON SEC440.* TO 'baxter'@'10.0.5.100' IDENTIFIED BY 'password';
 * CREATE USER 'baxter'@'10.0.5.101' IDENTIFIED BY 'password';
