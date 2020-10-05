@@ -1,3 +1,4 @@
+# Redundant Mariadb
 **Select u1 to be master, on that server run the following commands**  
 * nano /etc/mysql/mariadb.conf.d/50-server.cnf  
 ![](https://i.imgur.com/JaVKtcj.jpg)  
@@ -60,4 +61,6 @@
 * START SLAVE UNTIL master_gtid_pos='x-x-x';
 **Replace the Xs with the number you got in the picture**  
 ![](https://i.imgur.com/65vRU0C.jpg)  
+
+
   
