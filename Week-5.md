@@ -15,13 +15,43 @@ Picture
 
 * CREATE USER 'slavename'@'LOCALHOST' IDENTIFIED BY 'password';
 * GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'localhost' IDENTIFIED BY 'password' WITH GRANT OPTION;
-  
 * CREATE USER 'slavename'@'10.0.5.11' IDENTIFIED BY 'password';
 * GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.11' IDENTIFIED BY 'password' WITH GRANT OPTION;
-  
 * CREATE USER 'slavename'@'10.0.5.12' IDENTIFIED BY 'password';
 * GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.12' IDENTIFIED BY 'password' WITH GRANT OPTION;
-  
-* FLUSH PRIVILEGES;
-* 
-* 
+* FLUSH PRIVILEGES;  
+
+**On u2 enter** 
+
+* CREATE USER 'slavename'@'LOCALHOST' IDENTIFIED BY 'password';
+* GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'localhost' IDENTIFIED BY 'password' WITH GRANT OPTION;
+* CREATE USER 'slavename'@'10.0.5.10' IDENTIFIED BY 'password';
+* GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.10' IDENTIFIED BY 'password' WITH GRANT OPTION;
+* CREATE USER 'slavename'@'10.0.5.12' IDENTIFIED BY 'password';
+* GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.12' IDENTIFIED BY 'password' WITH GRANT OPTION;
+* FLUSH PRIVILEGES;  
+
+**On u3 enter**
+* CREATE USER 'slavename'@'LOCALHOST' IDENTIFIED BY 'password';
+* GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'localhost' IDENTIFIED BY 'password' WITH GRANT OPTION;
+* CREATE USER 'slavename'@'10.0.5.10' IDENTIFIED BY 'password';
+* GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.10' IDENTIFIED BY 'password' WITH GRANT OPTION;
+* CREATE USER 'slavename'@'10.0.5.11' IDENTIFIED BY 'password';
+* GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.11' IDENTIFIED BY 'password' WITH GRANT OPTION;
+* FLUSH PRIVILEGES;  
+
+**Check the status of your Master with the following command**  
+* SELECT @@global.gtid_binlog_pos;  
+Picture
+**Keep the number**  
+
+**On U2 and u3 enter a mysql shell**  
+
+* STOP SLAVE;
+* CHANGE MASTER TO MASTER_HOST='10.0.5.10', MASTER_USER='slavename', MASTER_PASSWORD='password', MASTER_PORT=3306, MASTER_CONNECT_RETRY=10, MASTER_USE_GTID=current_pos;  
+
+**On all servers exit the mysql shell and input  
+* mysql_upgrade -u root -p 
+
+
+
