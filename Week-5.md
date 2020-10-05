@@ -9,17 +9,13 @@ Enter a SQL shell on all servers with
 On u1 enter 
 * CREATE USER 'slavename'@'LOCALHOST' IDENTIFIED BY 'password';
 * GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'localhost' IDENTIFIED BY 'password' WITH GRANT OPTION;
-
-***
-
+  
 * CREATE USER 'slavename'@'10.0.5.11' IDENTIFIED BY 'password';
 * GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.11' IDENTIFIED BY 'password' WITH GRANT OPTION;
-
-***
-
+  
 * CREATE USER 'slavename'@'10.0.5.12' IDENTIFIED BY 'password';
 * GRANT REPLICATION SLAVE ON *.* TO 'slavename'@'10.0.5.12' IDENTIFIED BY 'password' WITH GRANT OPTION;
-
+  
 * FLUSH PRIVILEGES;
 * 
 * 
