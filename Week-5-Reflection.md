@@ -1,3 +1,5 @@
-I had a very tough time with this. I first had trouble when I was trying to set up the redundant mysql servers. I couldn't get the servers to communicate with each other. I was using mysql instead of mariadb. I installed mariadb and was ablet o figure out how to set it up. 
+During week 4 I had a very tough time with this. I first had trouble when I was trying to set up the redundant mysql servers. I couldn't get the servers to communicate with each other. I was using mysql instead of mariadb. I installed mariadb and was ablet o figure out how to set it up. 
 
-The next week I tried to set up Django. I managed to set up the service but I couldn't figure out how to add a new page. I ran out of time I still couldn't figure it out. However, I did manage to connect to the database servers, so I count it as a win. 
+During week 5 I tried to set up Django. I managed to set up the service but I couldn't figure out how to add a new page. I ran out of time I still couldn't figure it out. However, I did manage to connect to the database servers, so I count it as a win. 
+
+In the first 2 projects I had very little trouble. I managed to work out any problems very easily. I believe this is because I had worked with the systems before and because the configuration I hadn't done I found to be somewhat easy. In the 3rd project, I had the most trouble. I don't feel like I finished the project completely and that doesn't sit right with me. 
