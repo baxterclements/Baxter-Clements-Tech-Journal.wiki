@@ -1,7 +1,7 @@
 Select u1 to be master, on that server run the following commands
 * nano /etc/mysql/mariadb.conf.d/50-server.cnf
-Picture  
-Picture  
+Picture    
+Picture   
 do the same thing on the other servers but change the server ID to 3 and 5 respectively.   
 * Systemctl restart mariadb
 Enter a SQL shell on all servers with
