@@ -11,4 +11,12 @@
 * take snapshot called base
 * put on 480-wan  
 
-## 
+## Powershell PowerCLI and vCenter Connection  
+* in xubuntu WAN
+* **sudo snap install powershell --classic**
+* **sudo snap install code --classic
+* **code --install-extension ms-vcode.Powershell**
+* **pwsh**
+* In powershell
+* **install-module vmware.powercli -scope currentuser** answer **A**
+* 
