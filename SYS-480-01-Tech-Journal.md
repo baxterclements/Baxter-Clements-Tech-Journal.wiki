@@ -4,4 +4,4 @@
 * [Week 3](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-3)  
 * [Week 3 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-3-Reflections)  
 * [Week 5](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-5)
-* 
+* [Week 5 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-05-Weekly-Reflections)
