@@ -40,13 +40,13 @@
 * Configure centos with hostname fog and make a named admin user and give it the ip 10.0.17.5 and set dns and gateway
 * **fdisk /dev/sdb** use following inputs **n, p, enter, enter, enter, w**  
 * **mkfs.ext4 /dev/sdb1**
-* **vim /etc/fstab**
+* **vim /etc/fstab**  
 picture
 * **mkdir /images**
 * **chown -R root:fogproject /imgages**
 * **mount -a**
-* **mount**
-* **cd ~**
+* **mount**  
+* ** cd ~ **
 * **for service in http https tftp ftp mysql nfs mountd rpc-bind proxy-dhcp; do firewall-cmd --permanent --zone=public --add-service=$service; done**
 * **yum install git**
 * **mkdir /home/baxter/foginstall**
