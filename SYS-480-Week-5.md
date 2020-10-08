@@ -14,7 +14,7 @@
 ## Powershell PowerCLI and vCenter Connection  
 * in xubuntu WAN
 * **sudo snap install powershell --classic**
-* **sudo snap install code --classic
+* **sudo snap install code --classic**
 * **code --install-extension ms-vcode.Powershell**
 * **pwsh**
 * In powershell
@@ -41,7 +41,7 @@
 * **fdisk /dev/sdb** use following inputs **n, p, enter, enter, enter, w**  
 * **mkfs.ext4 /dev/sdb1**
 * **vim /etc/fstab**  
-picture
+![](https://i.imgur.com/sGLr3ud.jpg)
 * **mkdir /images**
 * **chown -R root:fogproject /imgages**
 * **mount -a**
