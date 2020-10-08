@@ -1,1 +1,2 @@
-p
+I started work on the 1st. I did 4.1, 4.2, and 4.3. I had no trouble. I tried to start writing the script but quickly gave up as I need to look back and refresh my knowledge on scripting. 
+On the 6th I finished 4.4 and 4.5. I had a little trouble finding the firewall ports for fog but I found them. I also forgot to capture the Centos dilvarable when I was doing it so I had to launch a linked clone and capture it off there. 
