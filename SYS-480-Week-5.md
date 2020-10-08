@@ -32,3 +32,52 @@
 * **dstore = get-datastore -name datastore2-super3**
 * **$folder = get-folder -name "BASE-VMS**
 * **$newvm = New-VM -nsme "Centos.7.base.f20.linked" -vm $basevm -linkedclone -referencesnapshot $snapshot -vmhost $vmhost -datastore $dstore -location $folder**
+* In VMware,  right click Centos.7.base.f20.linked, click clone to virtual machine, name it centos.7.base.f20, put it in BASE-VMS, use datastore2, finish
+* take snapshot of centos.7.base.f20 called base
+* do the same for each VM
+
+## Installing FOG
+* Configure centos with hostname fog and make a named admin user and give it the ip 10.0.17.5 and set dns and gateway
+* **fdisk /dev/sdb** use following inputs **n, p, enter, enter, enter, w**  
+* **mkfs.ext4 /dev/sdb1**
+* **vim /etc/fstab**
+picture
+* **mkdir /images**
+* **chown -R root:fogproject /imgages**
+* **mount -a**
+* **mount**
+* **cd ~**
+* **for service in http https tftp ftp mysql nfs mountd rpc-bind proxy-dhcp; do firewall-cmd --permanent --zone=public --add-service=$service; done**
+* **yum install git**
+* **mkdir /home/baxter/foginstall**
+* **cd /home/baxter/foginstall/**
+* **git clone https://github.com/fogproject/fogproject.git**
+* **cd fogproject/bin**
+* **sudo ./installfog.sh** use following inputs
+* **1, N, N, n, n, n, n, y, n, y**
+* go to url and hit install now
+* **enter**
+* go to fog and change user password
+
+## fog Capture and Deploy  
+* add option 66-10.0.17.5 and 67-undionly.kpxe to dhcp 
+* create a linked clone of Xubuntu
+* go into settings and change boot options to bios
+* go to fog dashboard and click images
+* create new image xubuntu.20.04-f20, change image type to multiple partition image, change os to linux
+* boot linked clone
+* change boot to network boot
+* hit quick registration and inventory
+* once it starts to boot turn off vm
+* vchange boot to boot to bios
+* in fog go to hosts
+* connect the image to host
+* go to tasks and list hosts and click the orage button
+* boot linked clone
+* boot from network save and exit
+* after capture shutdown
+* make new vm, xubuntu-fog-deploy, datastore2, esxi 6.5, linux ubuntu 64, 480-wan, finish
+* make it boot to bios
+* boot form network
+* hit deploy image
+* pick image
