@@ -1,0 +1,1 @@
+For this week I had to relearn how to PowerShell script. When I learned this in automation and scripting my teacher had to cancel a few classes when we were learning PowerShell scripting. After I relearned some of how to script I found it to be relativly easy to script the whole thing. It took a little while but I believe that it turned out well. 
