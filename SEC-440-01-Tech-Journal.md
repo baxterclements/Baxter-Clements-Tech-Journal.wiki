@@ -8,4 +8,4 @@
 [Week 5 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-5-Reflection)  
 
 [Week 6 ](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-6)  
-[Week 5\6 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-6-Reflection)  
+[Week 6 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-6-Reflection)  
