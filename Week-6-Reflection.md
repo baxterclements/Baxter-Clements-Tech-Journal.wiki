@@ -1,1 +1,1 @@
-asd
+When I started this project I had some trouble. I tried to get it to work with media wiki. Mediawiki has a strange plugin system and i could not get it to work. The next week I blew away the VM with Mediawiki on it and made a new one with WordPress. I was able to get WordPress to work with discord login without many problems. I had to troubleshoot why my call back URL wasn't working. It turned out I needed to make it a real URL and add https:// to the start. Other than that I didn't have any issues with WordPress and discord. 
