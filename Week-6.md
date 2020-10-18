@@ -4,7 +4,7 @@ On your apache server run these commands
 Enter the relavent information  
 * sudo vim /etc/apache2/conf-available/ssl-params.conf  
 add the following to the file  
-python '''
+vim ```
 SSLCipherSuite EECDH+AESGCM:EDH+AESGCM:AES256+EECDH:AES256+EDH
 SSLProtocol All -SSLv2 -SSLv3 -TLSv1 -TLSv1.1
 SSLHonorCipherOrder On
@@ -19,4 +19,4 @@ SSLUseStapling on
 SSLStaplingCache "shmcb:logs/stapling-cache(150000)"
 # Requires Apache >= 2.4.11
 SSLSessionTickets Off
-'''
+```
