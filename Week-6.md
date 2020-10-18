@@ -79,4 +79,4 @@ Go to the Configure OAuth tab and configure App Name, Client ID, Client Secret t
 ![](https://i.imgur.com/LtRvfEc.jpg)  
 click test configuration and go to Attribute / Role Mapping  
 select username from the dropdown menu  
-
+[ ](https://plugins.miniorange.com/guide-to-configure-discord-as-oauth-server)
