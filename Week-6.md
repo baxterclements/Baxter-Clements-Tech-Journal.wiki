@@ -1,4 +1,4 @@
-## Self Signed Cert
+## Self Signed Cert  
 On your apache server run these commands  
 * sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt  
 Enter the relavent information  
@@ -32,7 +32,7 @@ Add the marked sections
 * sudo apache2ctl configtest 
 * sudo systemctl restart apache2
 
-## Installing Wordpress
+## Installing Wordpress  
 on apache server  
 * mysql -u root -p  
 in mysql  
@@ -68,3 +68,15 @@ copy and paste into **/var/www/wordpress/wp-config.php**
 set the following   
 ![](https://i.imgur.com/eRgvbtV.jpg)  
 conplete the installation through the web console
+
+## Discord SSO  
+Go to the WordPress Dashboard -> Plugins and click on Add New  
+Search for a WordPress OAuth Single Sign-On plugin and click on Install Now and then activate  
+log into https://discordapp.com/login?redirect_to=%2Fdevelopers%2Fapplications%2Fme and click new application  
+Provide a name and click create  
+go to OAuth2 and add your URL as the redirect  
+Go to the Configure OAuth tab and configure App Name, Client ID, Client Secret that can be found in the discord developer portal  
+![](https://i.imgur.com/LtRvfEc.jpg)  
+click test configuration and go to Attribute / Role Mapping  
+select username from the dropdown menu  
+
