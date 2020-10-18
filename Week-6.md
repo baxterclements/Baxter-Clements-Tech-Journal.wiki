@@ -32,4 +32,39 @@ Add the marked sections
 * sudo apache2ctl configtest 
 * sudo systemctl restart apache2
 
-## 
+## Installing Wordpress
+on apache server  
+* mysql -u root -p  
+in mysql  
+* CREATE DATABASE wordpress DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;  
+* GRANT ALL ON wordpress.* TO 'wordpressuser'@'localhost' IDENTIFIED BY 'password';
+* FLUSH PRIVILEGES;  
+* EXIT;  
+On the apache server  
+* sudo apt install php-curl php-gd php-mbstring php-xml php-xmlrpc php-soap php-intl php-zip -y
+* sudo systemctl restart apache2
+* sudo vim /etc/apache2/sites-available/wordpress.conf
+add following to wordpress.conf  
+```
+<Directory /var/www/wordpress/>
+    AllowOverride All
+</Directory>
+```  
+* sudo a2enmod rewrite
+* sudo apache2ctl configtest
+* sudo systemctl restart apache2  
+* cd /tmp
+* curl -O https://wordpress.org/latest.tar.gz
+* tar xzvf latest.tar.gz
+* touch /tmp/wordpress/.htaccess  
+* cp /tmp/wordpress/wp-config-sample.php /tmp/wordpress/wp-config.php
+* mkdir /tmp/wordpress/wp-content/upgrade  
+* sudo cp -a /tmp/wordpress/. /var/www/wordpress
+* sudo chown -R www-data:www-data /var/www/wordpress
+* sudo find /var/www/wordpress/ -type d -exec chmod 750 {} \;
+* sudo find /var/www/wordpress/ -type f -exec chmod 640 {} \;  
+* curl -s https://api.wordpress.org/secret-key/1.1/salt/  
+copy and paste into **/var/www/wordpress/wp-config.php**  
+set the following   
+![](https://i.imgur.com/eRgvbtV.jpg)  
+conplete the installation through the web console
