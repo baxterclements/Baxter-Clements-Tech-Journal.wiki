@@ -1,1 +1,3 @@
-place
+I started with deliverables 1 and 2. They were pretty easy.   
+For deliverables 3 and 4 I didn't know how to get them to be able to run in PowerShell itself. I eventually found that if you paste them into the command line they will work that way.  
+I had some trouble with the DHCP playbook. I found that there was a problem with me dhcp.sh.j2 file. The configuration commands were incorrect and that made it not finish the configs and end without an error. 
