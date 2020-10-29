@@ -1,1 +1,1 @@
-sdfgsa
+I did both parts on Sunday the 25th. I had a little trouble getting the ubuntu servers to use netplan. The playbook for the ubuntu servers hangs at the end. I couldn't get it to end naturally I had to end it manually but the script runs and the servers got set up. I had no trouble with the centos servers. 
