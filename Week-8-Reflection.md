@@ -1,1 +1,1 @@
-safd
+I didn't have many hold-ups with this project. At first, I didn't know what I wanted to do until I saw SoftEther. There was also some trouble with setting up a client on my personal computer. I realized that my network sharing was turned off. I also had to put the cert into the trusted certs for windows. 
