@@ -1,1 +1,1 @@
-asdf
+This milestone wasn't very difficult. The only issue I had was getting the loop to run. I didn't realize I had to remove the debug line. Other than that I didn't have any issues. 
