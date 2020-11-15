@@ -1,1 +1,1 @@
-This milestone wasn't very difficult. The only issue I had was getting the loop to run. I didn't realize I had to remove the debug line. Other than that I didn't have any issues. 
+This milestone wasn't very difficult. I finished on the 12th. The only issue I had was getting the loop to run. I didn't realize I had to remove the debug line. Other than that I didn't have any issues. 
