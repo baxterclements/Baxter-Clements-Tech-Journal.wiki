@@ -13,3 +13,5 @@
 * [Week 8 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-8-Reflections)
 * [Week 9](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-9)
 * [Week 9 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-9-Reflections)
+* [Week 10](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-10)
+* [Week 10 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/SYS-480-Week-10-Reflections)
