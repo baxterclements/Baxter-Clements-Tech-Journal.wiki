@@ -12,3 +12,6 @@
   
 [Week 8 ](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-8)  
 [Week 8 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-8-Reflection)
+
+[Week 11 ](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-11)  
+[Week 11 Reflection](https://github.com/baxterclements/Baxter-Clements-Tech-Journal/wiki/Week-11-Reflection)
