@@ -13,7 +13,7 @@ You will then need to create a new directory and file
 * cd .aws
 * vim credentials  
 Copy and paste the info from here in to the file  
-pic  
+![](https://i.imgur.com/daBYbhG.jpg)  
 
 ## aws set up
 run these commands
